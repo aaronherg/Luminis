@@ -81,7 +81,7 @@ El panel usa JWT. El monitor se sirve desde `/api/mensajeria/monitor/getAll` y `
 
 ## Estructura
 
-- `API/Luminis/src/main/java/com/aarondevs/luminis`: módulos `Seguridad`, `Administracion`, `Clientes`, `Suscripciones`, `Mensajeria`, `General` y `Luminis` en `Controllers`, `Services`, `DAO`, `Models` y `Parameters`.
+- `API/Luminis/src/main/java/com/gooservis/luminis`: módulos `Seguridad`, `Administracion`, `Clientes`, `Suscripciones`, `Mensajeria`, `General` y `Luminis` en `Controllers`, `Services`, `DAO`, `Models` y `Parameters`.
 - `API/Luminis/src/main/webapp/pages`: `login`, `registro`, `center`, `customer` (pantallas en `pantallas/<opción>`), `comunes`, `files` (`img`, `languages`, `temes`, `paises`, `mapa`) y el motor del globo `globo.js`.
 - `API/Luminis/src/main/resources/permisos`: catálogos de permisos de administración y clientes.
 
@@ -101,8 +101,8 @@ mvn -o test
 mvn -o clean package
 ```
 
-El artefacto es `target/luminis-1.0.0.war`. Despliega en Tomcat 11. Si Nginx actúa como proxy, conserva HTTP/1.1 y los encabezados Upgrade y Connection para WebSocket.
+El artefacto es `target/luminis-1.0.1.war`. Despliega en Tomcat 11. Si Nginx actúa como proxy, conserva HTTP/1.1 y los encabezados Upgrade y Connection para WebSocket.
 
 ## Licencia
 
-Este proyecto está bajo la licencia AaronDevs.
+Este proyecto está bajo la licencia GooServis.
